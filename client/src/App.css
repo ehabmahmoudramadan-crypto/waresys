@@ -51,7 +51,7 @@ body {
 .sidebar-overlay {
   display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.3); z-index: 99;
 }
-.sidebar-overlay.visible { display: block; }
+
 
 .sidebar-logo {
   padding: 20px; display: flex; align-items: center; gap: 12px;
@@ -488,6 +488,7 @@ textarea.form-control { resize: vertical; min-height: 60px; }
 }
 @media (max-width: 768px) {
   .sidebar { transform: translateX(var(--sidebar-w)); }
+  .sidebar-overlay.visible { display: block; }
   .sidebar.open { transform: translateX(0); }
   .main-content { margin-right: 0 !important; }
   .page-content { padding: 16px; }
